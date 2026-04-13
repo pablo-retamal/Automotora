@@ -1,0 +1,45 @@
+#logo {
+
+    font-size: xxx-large;
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    color: white;
+}
+
+#slogan {
+    font-family: 'Nunito Sans', sans-serif;
+    font-style: italic;
+    font-weight: 300;
+    margin-top: 15%;
+    color: rgb(91, 0, 0);
+}
+
+#salir {
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 300;
+}
+
+#nav{
+    background-color: rgba(183, 7, 7, 0.863);
+
+}
+
+#titulo{
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 700;
+}
+
+h5{
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 700 !important;
+}
+
+p{
+    font-family: 'Nunito Sans', sans-serif;
+    font-style: oblique;
+}
+
+#cotizar{
+    font-family: 'Nunito Sans', sans-serif;
+}
